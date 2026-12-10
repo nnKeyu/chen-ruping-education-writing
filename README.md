@@ -13,7 +13,7 @@ The sample is limited to five short commentaries. This is an independent analyti
 
 ## Install
 
-Download the release ZIP and import the skill folder into a compatible Agent Skills host. For Claude, upload the ZIP in Customize → Skills. For WorkBuddy, use Skills → Add Skill → Upload Skill. You can also copy this folder into a supported project's skills directory. The required `SKILL.md` and relative references follow the [Agent Skills specification](https://agentskills.io/specification). Host-specific file editing and automatic invocation can vary.
+Download the Source code (zip) from the v1.0.0 release, extract it, and import the skill folder into a compatible Agent Skills host. For Claude, upload the ZIP in Customize → Skills. For WorkBuddy, use Skills → Add Skill → Upload Skill. You can also copy this folder into a supported project's skills directory. The required `SKILL.md` and relative references follow the [Agent Skills specification](https://agentskills.io/specification). Host-specific file editing and automatic invocation can vary.
 
 ## Example prompts
 
